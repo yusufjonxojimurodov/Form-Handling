@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 100%;
+  width: 90%;
+  margin: 0 auto;
+}
+
+body {
+  background: linear-gradient(136.52deg, #cfd3e3 80.53%, #71b34c 80.53%);
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0 !important;
+  padding: 0 !important;
+}
